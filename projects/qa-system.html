@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Q&A System - AI-powered question answering using RAG architecture">
+    <title>Q&A System (RAG) | Doğukan Taha Tıraş</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="project-detail.css">
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo"><span class="logo-bracket">&lt;</span>DTT<span
+                    class="logo-bracket">/&gt;</span></a>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="../index.html#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="../index.html#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="project-hero">
+        <div class="project-hero-bg gradient-cyan"></div>
+        <div class="container">
+            <a href="../index.html#projects" class="back-link"><i class="fas fa-arrow-left"></i> Back to Projects</a>
+            <div class="project-hero-content">
+                <div class="project-badge">NLP • RAG</div>
+                <h1>Q&A System (RAG)</h1>
+                <p class="project-tagline">AI-powered question answering system using Retrieval-Augmented Generation</p>
+                <div class="project-links">
+                    <a href="https://github.com/dodovlski/Q8A-Model-Based-on-Web-Traffic-Logs" target="_blank"
+                        class="btn btn-primary">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="project-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="main-content">
+                    <div class="content-section">
+                        <h2>📋 Project Overview</h2>
+                        <p><strong>Q&A System Based on Web Traffic Logs</strong> is an AI-powered NLP system that uses
+                            Retrieval-Augmented Generation (RAG) pattern to answer natural language questions about
+                            Apache web traffic logs.</p>
+                        <p>The system combines TF-IDF vectorization, FAISS similarity search, and HuggingFace T5 model
+                            to provide accurate answers from unstructured log data.</p>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🔄 RAG Architecture</h2>
+                        <div class="code-block">
+                            <pre>
+┌─────────────────────────────────────────────────────────────────────┐
+│                     RAG Pipeline Architecture                        │
+├─────────────────────────────────────────────────────────────────────┤
+│                                                                      │
+│   ┌──────────┐    ┌──────────┐    ┌──────────┐    ┌──────────┐     │
+│   │  User    │───▶│  TF-IDF  │───▶│  FAISS   │───▶│    T5    │     │
+│   │ Question │    │Vectorizer│    │ Retrieval│    │Generator │     │
+│   └──────────┘    └──────────┘    └──────────┘    └──────────┘     │
+│        │                                               │            │
+│        │           RETRIEVAL PHASE                     │            │
+│        │     ┌─────────────────────┐                   │            │
+│        └────▶│  Question → Vector  │◀──────────────────┘            │
+│              │  Find Similar Docs  │                                │
+│              │  Return Top-K       │                                │
+│              └─────────────────────┘                                │
+│                        │                                            │
+│                        ▼                                            │
+│              ┌─────────────────────┐                                │
+│              │  GENERATION PHASE   │                                │
+│              │  Context + Question │                                │
+│              │  → T5 → Answer      │                                │
+│              └─────────────────────┘                                │
+│                                                                      │
+└─────────────────────────────────────────────────────────────────────┘</pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🎯 Key Components</h2>
+                        <div class="features-list">
+                            <div class="feature-item">
+                                <i class="fas fa-file-alt"></i>
+                                <div>
+                                    <h4>Log Generation</h4>
+                                    <p>Synthetic Apache log generator creating realistic web traffic patterns with
+                                        various HTTP methods, status codes, and user agents</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-vector-square"></i>
+                                <div>
+                                    <h4>TF-IDF Vectorization</h4>
+                                    <p>Document vectorization using Scikit-learn's TF-IDF vectorizer for semantic
+                                        representation</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-search"></i>
+                                <div>
+                                    <h4>FAISS Retrieval</h4>
+                                    <p>Facebook's efficient similarity search library for fast nearest neighbor lookup
+                                        in vector space</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-robot"></i>
+                                <div>
+                                    <h4>T5 Generation</h4>
+                                    <p>HuggingFace's T5 (Text-to-Text Transfer Transformer) for generating natural
+                                        language answers</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>💬 Example Queries</h2>
+                        <div class="code-block">
+                            <pre>
+Q: "How many requests returned a 404 error?"
+A: "There were 127 requests that returned a 404 Not Found status."
+
+Q: "What was the most common HTTP method used?"
+A: "GET was the most common method with 3,421 requests."
+
+Q: "Which IP address made the most requests?"
+A: "IP 192.168.1.105 made the highest number of requests at 542."</pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🎓 Skills & Learning</h2>
+                        <ul class="skills-learned">
+                            <li>RAG (Retrieval-Augmented Generation) architecture</li>
+                            <li>TF-IDF text vectorization</li>
+                            <li>FAISS vector similarity search</li>
+                            <li>HuggingFace Transformers (T5)</li>
+                            <li>Log parsing and analysis</li>
+                            <li>NLP pipeline construction</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <aside class="project-sidebar">
+                    <div class="sidebar-card">
+                        <h3>Tech Stack</h3>
+                        <div class="tech-stack">
+                            <div class="tech-category">
+                                <h4>NLP/ML</h4>
+                                <div class="tech-tags">
+                                    <span>HuggingFace T5</span>
+                                    <span>FAISS</span>
+                                    <span>TF-IDF</span>
+                                    <span>Scikit-learn</span>
+                                </div>
+                            </div>
+                            <div class="tech-category">
+                                <h4>Data</h4>
+                                <div class="tech-tags">
+                                    <span>Pandas</span>
+                                    <span>NumPy</span>
+                                    <span>Python</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3>Project Info</h3>
+                        <ul class="project-info-list">
+                            <li><strong>Year:</strong> 2024</li>
+                            <li><strong>Type:</strong> NLP System</li>
+                            <li><strong>Architecture:</strong> RAG</li>
+                            <li><strong>Model:</strong> T5-small</li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3>Links</h3>
+                        <div class="sidebar-links">
+                            <a href="https://github.com/dodovlski/Q8A-Model-Based-on-Web-Traffic-Logs"
+                                target="_blank"><i class="fab fa-github"></i> GitHub Repository</a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Designed & Built by <span class="highlight">Doğukan Taha Tıraş</span></p>
+            <p class="footer-copyright">© 2026 All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

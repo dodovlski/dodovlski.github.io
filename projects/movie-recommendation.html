@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Movie Recommendation System - Content-based filtering with cosine similarity">
+    <title>Movie Recommendation System | Doğukan Taha Tıraş</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="project-detail.css">
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo"><span class="logo-bracket">&lt;</span>DTT<span
+                    class="logo-bracket">/&gt;</span></a>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="../index.html#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="../index.html#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="project-hero">
+        <div class="project-hero-bg gradient-red"></div>
+        <div class="container">
+            <a href="../index.html#projects" class="back-link"><i class="fas fa-arrow-left"></i> Back to Projects</a>
+            <div class="project-hero-content">
+                <div class="project-badge">ML • Recommendation</div>
+                <h1>Movie Recommendation System</h1>
+                <p class="project-tagline">Content-based movie recommender analyzing 950K+ films with cosine similarity
+                </p>
+                <div class="project-links">
+                    <a href="https://github.com/dodovlski/ContentBased-Movie-Recommended-System" target="_blank"
+                        class="btn btn-primary">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="project-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="main-content">
+                    <div class="content-section">
+                        <h2>📋 Project Overview</h2>
+                        <p><strong>Content-Based Movie Recommendation System</strong> is a machine learning project that
+                            suggests similar movies based on user selection. Built during my internship at Teracity
+                            Software Technologies, it uses text processing and similarity metrics to find movies with
+                            similar characteristics.</p>
+                        <p>The system analyzes movie attributes like genres, keywords, cast, crew, and overview to
+                            calculate similarity scores.</p>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>📊 Dataset Statistics</h2>
+                        <div class="metrics-grid">
+                            <div class="metric-item">
+                                <span class="metric-value">950K+</span>
+                                <span class="metric-label">Movies Analyzed</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-value">5000</span>
+                                <span class="metric-label">Top Features</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-value">5</span>
+                                <span class="metric-label">Recommendations</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-value">TMDb</span>
+                                <span class="metric-label">API Integration</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🎯 Algorithm Pipeline</h2>
+                        <div class="features-list">
+                            <div class="feature-item">
+                                <i class="fas fa-database"></i>
+                                <div>
+                                    <h4>Data Preprocessing</h4>
+                                    <p>Merge movies and credits datasets, extract relevant features (genres, keywords,
+                                        cast, crew, overview)</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-text-height"></i>
+                                <div>
+                                    <h4>Text Normalization</h4>
+                                    <p>NLTK Porter Stemmer reduces words to root form, removing spaces and converting to
+                                        lowercase</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-vector-square"></i>
+                                <div>
+                                    <h4>CountVectorizer</h4>
+                                    <p>Convert text tags to numerical vectors with max 5000 features and English stop
+                                        words removal</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-calculator"></i>
+                                <div>
+                                    <h4>Cosine Similarity</h4>
+                                    <p>Calculate similarity scores between all movie pairs to find closest matches</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🖥️ Streamlit Interface</h2>
+                        <p>The web application provides an intuitive interface for users to:</p>
+                        <ul class="skills-learned">
+                            <li>Select a movie from dropdown menu</li>
+                            <li>View movie posters via TMDb API</li>
+                            <li>Get 5 similar movie recommendations</li>
+                            <li>See similarity-based ranking</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🎓 Skills & Learning</h2>
+                        <ul class="skills-learned">
+                            <li>Content-based filtering algorithms</li>
+                            <li>Cosine similarity for text matching</li>
+                            <li>NLTK for natural language processing</li>
+                            <li>Scikit-learn CountVectorizer</li>
+                            <li>Streamlit web application development</li>
+                            <li>External API integration (TMDb)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <aside class="project-sidebar">
+                    <div class="sidebar-card">
+                        <h3>Tech Stack</h3>
+                        <div class="tech-stack">
+                            <div class="tech-category">
+                                <h4>ML/NLP</h4>
+                                <div class="tech-tags">
+                                    <span>Scikit-learn</span>
+                                    <span>NLTK</span>
+                                    <span>Pandas</span>
+                                    <span>NumPy</span>
+                                </div>
+                            </div>
+                            <div class="tech-category">
+                                <h4>Web</h4>
+                                <div class="tech-tags">
+                                    <span>Streamlit</span>
+                                    <span>TMDb API</span>
+                                    <span>Requests</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3>Project Info</h3>
+                        <ul class="project-info-list">
+                            <li><strong>Year:</strong> 2024</li>
+                            <li><strong>Type:</strong> Internship Project</li>
+                            <li><strong>Company:</strong> Teracity</li>
+                            <li><strong>Algorithm:</strong> Content-Based</li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3>Links</h3>
+                        <div class="sidebar-links">
+                            <a href="https://github.com/dodovlski/ContentBased-Movie-Recommended-System"
+                                target="_blank"><i class="fab fa-github"></i> GitHub Repository</a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Designed & Built by <span class="highlight">Doğukan Taha Tıraş</span></p>
+            <p class="footer-copyright">© 2026 All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

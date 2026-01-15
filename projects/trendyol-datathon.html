@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Trendyol Search Ranking - E-commerce product ranking with CatBoost and semantic search">
+    <title>Trendyol Search Ranking | Doğukan Taha Tıraş</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="project-detail.css">
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo"><span class="logo-bracket">&lt;</span>DTT<span
+                    class="logo-bracket">/&gt;</span></a>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="../index.html#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="../index.html#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="project-hero">
+        <div class="project-hero-bg gradient-orange"></div>
+        <div class="container">
+            <a href="../index.html#projects" class="back-link"><i class="fas fa-arrow-left"></i> Back to Projects</a>
+            <div class="project-hero-content">
+                <div class="project-badge">E-Commerce • ML</div>
+                <h1>Trendyol Search Ranking</h1>
+                <p class="project-tagline">Product search & ranking engine with CatBoost and semantic embeddings for 5M+
+                    products</p>
+                <div class="project-links">
+                    <a href="https://github.com/dodovlski/Trendyol-Hackhaton-25" target="_blank"
+                        class="btn btn-primary">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="project-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="main-content">
+                    <div class="content-section">
+                        <h2>📋 Competition Overview</h2>
+                        <p><strong>Trendyol E-Ticaret Datathon & Hackathon 2025</strong> focused on optimizing
+                            e-commerce search results to improve click and order rates. The competition had two phases:
+                            Datathon for model development and Hackathon for demo application.</p>
+                        <p>The goal was to develop a ranking model that orders products based on their likelihood to be
+                            clicked and purchased for a given search query.</p>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🎯 Model Architecture</h2>
+                        <div class="features-list">
+                            <div class="feature-item">
+                                <i class="fas fa-sort-amount-down"></i>
+                                <div>
+                                    <h4>CatBoost Ranker</h4>
+                                    <p>Learning-to-Rank model with pairwise loss (YetiRankPairwise) for optimal product
+                                        ordering</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-brain"></i>
+                                <div>
+                                    <h4>Sentence Transformers</h4>
+                                    <p>Semantic embeddings using 'all-MiniLM-L6-v2' for query-product similarity
+                                        measurement</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-search"></i>
+                                <div>
+                                    <h4>FAISS Vector Search</h4>
+                                    <p>Efficient similarity search across 5M+ products using Facebook's vector index</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-desktop"></i>
+                                <div>
+                                    <h4>Streamlit Demo</h4>
+                                    <p>Interactive web application for real-time product search and ranking
+                                        demonstration</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🔧 Feature Engineering</h2>
+                        <ul class="skills-learned">
+                            <li>Query-product semantic similarity scores</li>
+                            <li>Product popularity metrics (clicks, orders, impressions)</li>
+                            <li>Price competitiveness indicators</li>
+                            <li>Category and brand embeddings</li>
+                            <li>Historical CTR and conversion rates</li>
+                            <li>Text matching features (TF-IDF, BM25)</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>📊 Evaluation Metric</h2>
+                        <p>The competition used a weighted combination of:</p>
+                        <div class="code-block">
+                            <pre>
+Final Score = 0.5 × NDCG@20 + 0.3 × MRR + 0.2 × MAP
+
+Where:
+- NDCG@20: Normalized Discounted Cumulative Gain at top 20
+- MRR: Mean Reciprocal Rank
+- MAP: Mean Average Precision</pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🎓 Skills & Learning</h2>
+                        <ul class="skills-learned">
+                            <li>Learning-to-Rank algorithms</li>
+                            <li>Semantic search with embeddings</li>
+                            <li>CatBoost for ranking problems</li>
+                            <li>FAISS vector indexing</li>
+                            <li>E-commerce search optimization</li>
+                            <li>Streamlit application development</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <aside class="project-sidebar">
+                    <div class="sidebar-card">
+                        <h3>Tech Stack</h3>
+                        <div class="tech-stack">
+                            <div class="tech-category">
+                                <h4>ML/Ranking</h4>
+                                <div class="tech-tags">
+                                    <span>CatBoost</span>
+                                    <span>Sentence Transformers</span>
+                                    <span>FAISS</span>
+                                </div>
+                            </div>
+                            <div class="tech-category">
+                                <h4>Data</h4>
+                                <div class="tech-tags">
+                                    <span>Polars</span>
+                                    <span>Pandas</span>
+                                    <span>NumPy</span>
+                                </div>
+                            </div>
+                            <div class="tech-category">
+                                <h4>Demo</h4>
+                                <div class="tech-tags">
+                                    <span>Streamlit</span>
+                                    <span>Python</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3>Project Info</h3>
+                        <ul class="project-info-list">
+                            <li><strong>Year:</strong> 2025</li>
+                            <li><strong>Type:</strong> Competition</li>
+                            <li><strong>Products:</strong> 5M+</li>
+                            <li><strong>Model:</strong> CatBoost Ranker</li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3>Links</h3>
+                        <div class="sidebar-links">
+                            <a href="https://github.com/dodovlski/Trendyol-Hackhaton-25" target="_blank"><i
+                                    class="fab fa-github"></i> GitHub Repository</a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Designed & Built by <span class="highlight">Doğukan Taha Tıraş</span></p>
+            <p class="footer-copyright">© 2026 All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

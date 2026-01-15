@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Auralize - AI-powered creative aura discovery platform with GPT-4o integration">
+    <title>Auralize | Doğukan Taha Tıraş</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="project-detail.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo"><span class="logo-bracket">&lt;</span>DTT<span
+                    class="logo-bracket">/&gt;</span></a>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="../index.html#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="../index.html#education" class="nav-link">Education</a></li>
+                <li class="nav-item"><a href="../index.html#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="../index.html#experience" class="nav-link">Experience</a></li>
+                <li class="nav-item"><a href="../index.html#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div class="project-hero-bg gradient-purple"></div>
+        <div class="container">
+            <a href="../index.html#projects" class="back-link"><i class="fas fa-arrow-left"></i> Back to Projects</a>
+            <div class="project-hero-content">
+                <div class="project-badge">AI/ML • Full-Stack</div>
+                <h1>Auralize</h1>
+                <p class="project-tagline">AI-powered creative aura discovery platform</p>
+                <div class="project-links">
+                    <a href="https://github.com/xPoleStarx/auralize" target="_blank" class="btn btn-primary">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Content -->
+    <section class="project-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="main-content">
+                    <div class="content-section">
+                        <h2>📋 Project Overview</h2>
+                        <p><strong>Auralize</strong> is an AI-powered, interactive full-stack web platform that enables
+                            users to discover and develop their creative "auras". It aims to reveal the creativity
+                            within everyone by generating AI-powered artworks, stories, and sounds through visual
+                            quizzes, personal preferences, and free inputs.</p>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🎯 Goals & Objectives</h2>
+                        <div class="goals-grid">
+                            <div class="goal-card">
+                                <h4>Personal Discovery</h4>
+                                <p>Enable users to discover their creative tendencies and thinking styles</p>
+                            </div>
+                            <div class="goal-card">
+                                <h4>AI-Powered Insights</h4>
+                                <p>Analyze quiz answers to provide in-depth insights about strengths and potentials</p>
+                            </div>
+                            <div class="goal-card">
+                                <h4>Visual & Story Experience</h4>
+                                <p>Represent user's aura with visual crystals and personalized stories</p>
+                            </div>
+                            <div class="goal-card">
+                                <h4>Community & Sharing</h4>
+                                <p>Create a community space for sharing and viewing aura results</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🏗️ System Architecture</h2>
+                        <div class="code-block">
+                            <pre>
+┌─────────────────────────────────────────────────────────────────────┐
+│                        Auralize Platform                            │
+├─────────────────────────────────────────────────────────────────────┤
+│                                                                     │
+│  ┌──────────────┐    ┌──────────────┐    ┌──────────────────┐      │
+│  │   Frontend   │◄──►│   Backend    │◄──►│   AI Services    │      │
+│  │   (React)    │    │  (Node.js)   │    │ (OpenAI/DeepSeek)│      │
+│  └──────────────┘    └──────────────┘    └──────────────────┘      │
+│         │                   │                     │                │
+│         ▼                   ▼                     ▼                │
+│  ┌──────────────┐    ┌──────────────┐    ┌──────────────────┐      │
+│  │ Framer Motion│    │   Express    │    │   GPT-4o-mini    │      │
+│  │ Animations   │    │   REST API   │    │   Text Generation│      │
+│  └──────────────┘    └──────────────┘    └──────────────────┘      │
+│                                                                     │
+└─────────────────────────────────────────────────────────────────────┘</pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>✨ Key Features</h2>
+                        <div class="features-list">
+                            <div class="feature-item">
+                                <i class="fas fa-gamepad"></i>
+                                <div>
+                                    <h4>Dynamic Quiz System</h4>
+                                    <p>4 different quiz types with 20+ questions each: Creative, Career, Mood, and
+                                        Personal Development quizzes with visual options, emojis, and conditional
+                                        questions</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-robot"></i>
+                                <div>
+                                    <h4>AI-Powered Analysis</h4>
+                                    <p>GPT-4o-mini analyzes quiz answers to generate personalized aura stories,
+                                        strengths analysis, potentials, and thinking style profiles</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-palette"></i>
+                                <div>
+                                    <h4>10 Aura Types</h4>
+                                    <p>Creative, Analytical, Empathic, Energetic, Visionary, Leadership, Balanced,
+                                        Passionate, Peaceful, and Mindful auras with unique color palettes</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-users"></i>
+                                <div>
+                                    <h4>Community Gallery</h4>
+                                    <p>Social space for sharing aura results, likes system, hashtag support, and user
+                                        profiles</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🎓 Skills & Learning</h2>
+                        <ul class="skills-learned">
+                            <li>React 19 with modern frontend development</li>
+                            <li>TypeScript for type-safe programming</li>
+                            <li>Node.js/Express RESTful API design</li>
+                            <li>OpenAI API integration and prompt engineering</li>
+                            <li>Framer Motion for advanced animations</li>
+                            <li>Canvas API for particle systems</li>
+                            <li>Modular service architecture design</li>
+                            <li>SOLID principles application</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <aside class="project-sidebar">
+                    <div class="sidebar-card">
+                        <h3>Tech Stack</h3>
+                        <div class="tech-stack">
+                            <div class="tech-category">
+                                <h4>Frontend</h4>
+                                <div class="tech-tags">
+                                    <span>React 19</span>
+                                    <span>TypeScript</span>
+                                    <span>Framer Motion</span>
+                                    <span>React Router</span>
+                                    <span>Axios</span>
+                                </div>
+                            </div>
+                            <div class="tech-category">
+                                <h4>Backend</h4>
+                                <div class="tech-tags">
+                                    <span>Node.js</span>
+                                    <span>Express</span>
+                                    <span>OpenAI SDK</span>
+                                    <span>Winston</span>
+                                </div>
+                            </div>
+                            <div class="tech-category">
+                                <h4>AI Services</h4>
+                                <div class="tech-tags">
+                                    <span>GPT-4o-mini</span>
+                                    <span>DeepSeek</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3>Project Info</h3>
+                        <ul class="project-info-list">
+                            <li><strong>Year:</strong> 2024</li>
+                            <li><strong>Type:</strong> Full-Stack Web App</li>
+                            <li><strong>Pages:</strong> 10</li>
+                            <li><strong>Quiz Types:</strong> 4</li>
+                            <li><strong>Aura Types:</strong> 10</li>
+                            <li><strong>Languages:</strong> 11 (Docs)</li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3>Links</h3>
+                        <div class="sidebar-links">
+                            <a href="https://github.com/xPoleStarx/auralize" target="_blank"><i
+                                    class="fab fa-github"></i> GitHub Repository</a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Designed & Built by <span class="highlight">Doğukan Taha Tıraş</span></p>
+            <p class="footer-copyright">© 2026 All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

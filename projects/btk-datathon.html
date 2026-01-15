@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="BTK Datathon 2024 - Scholarship evaluation prediction with CatBoost">
+    <title>BTK Datathon 2024 | Doğukan Taha Tıraş</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="project-detail.css">
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo"><span class="logo-bracket">&lt;</span>DTT<span
+                    class="logo-bracket">/&gt;</span></a>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="../index.html#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="../index.html#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="project-hero">
+        <div class="project-hero-bg gradient-purple"></div>
+        <div class="container">
+            <a href="../index.html#projects" class="back-link"><i class="fas fa-arrow-left"></i> Back to Projects</a>
+            <div class="project-hero-content">
+                <div class="project-badge">Data Science • ML</div>
+                <h1>BTK Datathon 2024</h1>
+                <p class="project-tagline">Scholarship evaluation prediction with CatBoost on 76K+ records</p>
+                <div class="project-links">
+                    <a href="https://github.com/dodovlski/BTK-Datathonn-2024" target="_blank" class="btn btn-primary">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="project-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="main-content">
+                    <div class="content-section">
+                        <h2>📋 Project Overview</h2>
+                        <p><strong>BTK Datathon 2024</strong> focused on predicting scholarship application evaluation
+                            scores using machine learning. The challenge involved processing a large dataset with
+                            76,000+ records and 44 features to build an accurate regression model.</p>
+                        <p>The project demonstrates a comprehensive data science pipeline from EDA to model deployment.
+                        </p>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>📊 Dataset Statistics</h2>
+                        <div class="metrics-grid">
+                            <div class="metric-item">
+                                <span class="metric-value">76K+</span>
+                                <span class="metric-label">Records</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-value">44</span>
+                                <span class="metric-label">Features</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-value">8</span>
+                                <span class="metric-label">Models Tested</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-value">RMSE</span>
+                                <span class="metric-label">Evaluation Metric</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🎯 Methodology</h2>
+                        <div class="features-list">
+                            <div class="feature-item">
+                                <i class="fas fa-search"></i>
+                                <div>
+                                    <h4>Exploratory Data Analysis</h4>
+                                    <p>Comprehensive analysis of feature distributions, missing values, and correlations
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-broom"></i>
+                                <div>
+                                    <h4>Data Cleaning</h4>
+                                    <p>City/university standardization, age calculation from birth dates, outlier
+                                        handling</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-code-branch"></i>
+                                <div>
+                                    <h4>Feature Engineering</h4>
+                                    <p>Label Encoding, One-Hot Encoding, Rare Encoding for categorical variables</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-chart-bar"></i>
+                                <div>
+                                    <h4>Model Comparison</h4>
+                                    <p>8 regression models tested with cross-validation: Linear Regression, KNN,
+                                        Decision Tree, Random Forest, Gradient Boosting, XGBoost, LightGBM, CatBoost</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>📈 Model Performance</h2>
+                        <table class="content-table">
+                            <thead>
+                                <tr>
+                                    <th>Model</th>
+                                    <th>RMSE (CV)</th>
+                                    <th>R² Score</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>CatBoost Regressor</strong></td>
+                                    <td><strong>Best</strong></td>
+                                    <td><strong>Highest</strong></td>
+                                </tr>
+                                <tr>
+                                    <td>LightGBM Regressor</td>
+                                    <td>2nd</td>
+                                    <td>High</td>
+                                </tr>
+                                <tr>
+                                    <td>XGBoost Regressor</td>
+                                    <td>3rd</td>
+                                    <td>High</td>
+                                </tr>
+                                <tr>
+                                    <td>Random Forest</td>
+                                    <td>4th</td>
+                                    <td>Medium</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🎓 Skills & Learning</h2>
+                        <ul class="skills-learned">
+                            <li>Complete data science pipeline implementation</li>
+                            <li>Advanced feature engineering techniques</li>
+                            <li>Gradient boosting model comparison</li>
+                            <li>Hyperparameter optimization with GridSearchCV</li>
+                            <li>Cross-validation strategies</li>
+                            <li>Competition-level data preprocessing</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <aside class="project-sidebar">
+                    <div class="sidebar-card">
+                        <h3>Tech Stack</h3>
+                        <div class="tech-stack">
+                            <div class="tech-category">
+                                <h4>ML Models</h4>
+                                <div class="tech-tags">
+                                    <span>CatBoost</span>
+                                    <span>LightGBM</span>
+                                    <span>XGBoost</span>
+                                    <span>Scikit-learn</span>
+                                </div>
+                            </div>
+                            <div class="tech-category">
+                                <h4>Data</h4>
+                                <div class="tech-tags">
+                                    <span>Pandas</span>
+                                    <span>NumPy</span>
+                                    <span>Matplotlib</span>
+                                    <span>Seaborn</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3>Project Info</h3>
+                        <ul class="project-info-list">
+                            <li><strong>Year:</strong> 2024</li>
+                            <li><strong>Type:</strong> Competition</li>
+                            <li><strong>Best Model:</strong> CatBoost</li>
+                            <li><strong>Task:</strong> Regression</li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3>Links</h3>
+                        <div class="sidebar-links">
+                            <a href="https://github.com/dodovlski/BTK-Datathonn-2024" target="_blank"><i
+                                    class="fab fa-github"></i> GitHub Repository</a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Designed & Built by <span class="highlight">Doğukan Taha Tıraş</span></p>
+            <p class="footer-copyright">© 2026 All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="PharmaChain - Enterprise blockchain solution for pharmaceutical supply chain tracking">
+    <title>PharmaChain | Doğukan Taha Tıraş</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="project-detail.css">
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo"><span class="logo-bracket">&lt;</span>DTT<span
+                    class="logo-bracket">/&gt;</span></a>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="../index.html#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="../index.html#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="project-hero">
+        <div class="project-hero-bg gradient-blue"></div>
+        <div class="container">
+            <a href="../index.html#projects" class="back-link"><i class="fas fa-arrow-left"></i> Back to Projects</a>
+            <div class="project-hero-content">
+                <div class="project-badge">Blockchain • Web3</div>
+                <h1>PharmaChain</h1>
+                <p class="project-tagline">Enterprise blockchain solution for pharmaceutical supply chain tracking on
+                    Ethereum Sepolia Testnet</p>
+                <div class="project-links">
+                    <a href="https://github.com/dodovlski/PharmaChain" target="_blank" class="btn btn-primary">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="project-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="main-content">
+                    <div class="content-section">
+                        <h2>📋 Project Overview</h2>
+                        <p><strong>PharmaChain</strong> is a blockchain-based solution designed to track pharmaceutical
+                            products throughout the supply chain, ensuring authenticity, maintaining cold chain
+                            integrity, and providing patients with a reliable way to verify their medications.</p>
+                        <p>The project addresses critical issues in pharmaceutical distribution including
+                            counterfeiting, temperature control, and supply chain transparency.</p>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🎯 Key Features</h2>
+                        <div class="features-list">
+                            <div class="feature-item">
+                                <i class="fas fa-link"></i>
+                                <div>
+                                    <h4>Unified Tracking</h4>
+                                    <p>Single, immutable record for each pharmaceutical product throughout its journey
+                                        from manufacturer to patient</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-toggle-on"></i>
+                                <div>
+                                    <h4>Dual-Mode Architecture</h4>
+                                    <p>Seamlessly switch between mock mode for development and live blockchain mode for
+                                        production</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-temperature-low"></i>
+                                <div>
+                                    <h4>Cold Chain Monitoring</h4>
+                                    <p>IoT-simulated temperature tracking ensuring pharmaceuticals maintain proper
+                                        storage conditions</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-user-shield"></i>
+                                <div>
+                                    <h4>Patient Verification</h4>
+                                    <p>Patient-centric verification system allowing end-users to confirm medication
+                                        authenticity</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🔄 Supply Chain Flow</h2>
+                        <div class="code-block">
+                            <pre>
+MANUFACTURER          DISTRIBUTOR           PHARMACY              PATIENT
+     │                     │                    │                    │
+     │  1. Register Drug   │                    │                    │
+     │ ──────────────────► │                    │                    │
+     │                     │  2. Transfer       │                    │
+     │                     │ ────────────────►  │                    │
+     │                     │                    │  3. Dispense       │
+     │                     │                    │ ─────────────────► │
+     │                     │                    │                    │
+     ▼                     ▼                    ▼                    ▼
+┌─────────┐           ┌─────────┐          ┌─────────┐         ┌─────────┐
+│ Create  │           │ Update  │          │ Update  │         │ Verify  │
+│ NFT     │           │ Location│          │ Status  │         │ Drug    │
+└─────────┘           └─────────┘          └─────────┘         └─────────┘</pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🔐 Smart Contract Features</h2>
+                        <ul class="skills-learned">
+                            <li>ERC-721 compliant NFT for each drug unit</li>
+                            <li>Role-based access control (RBAC)</li>
+                            <li>On-chain temperature logging</li>
+                            <li>Complete ownership transfer history</li>
+                            <li>Patient verification mechanisms</li>
+                            <li>Recall functionality for compromised products</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🎓 Skills & Learning</h2>
+                        <ul class="skills-learned">
+                            <li>Solidity smart contract development</li>
+                            <li>Ethereum blockchain fundamentals</li>
+                            <li>Hardhat development environment</li>
+                            <li>Web3 frontend integration with Ethers.js</li>
+                            <li>ERC-721 (NFT) token standard</li>
+                            <li>Supply chain process modeling</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <aside class="project-sidebar">
+                    <div class="sidebar-card">
+                        <h3>Tech Stack</h3>
+                        <div class="tech-stack">
+                            <div class="tech-category">
+                                <h4>Blockchain</h4>
+                                <div class="tech-tags">
+                                    <span>Solidity</span>
+                                    <span>Hardhat</span>
+                                    <span>Ethers.js</span>
+                                    <span>OpenZeppelin</span>
+                                </div>
+                            </div>
+                            <div class="tech-category">
+                                <h4>Frontend</h4>
+                                <div class="tech-tags">
+                                    <span>React</span>
+                                    <span>TypeScript</span>
+                                    <span>Vite</span>
+                                    <span>Tailwind CSS</span>
+                                </div>
+                            </div>
+                            <div class="tech-category">
+                                <h4>Network</h4>
+                                <div class="tech-tags">
+                                    <span>Ethereum Sepolia</span>
+                                    <span>MetaMask</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3>Project Info</h3>
+                        <ul class="project-info-list">
+                            <li><strong>Year:</strong> 2025</li>
+                            <li><strong>Type:</strong> Blockchain DApp</li>
+                            <li><strong>Network:</strong> Sepolia Testnet</li>
+                            <li><strong>Token:</strong> ERC-721 NFT</li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3>Links</h3>
+                        <div class="sidebar-links">
+                            <a href="https://github.com/dodovlski/PharmaChain" target="_blank"><i
+                                    class="fab fa-github"></i> GitHub Repository</a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Designed & Built by <span class="highlight">Doğukan Taha Tıraş</span></p>
+            <p class="footer-copyright">© 2026 All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

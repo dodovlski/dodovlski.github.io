@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Educational Insights Database - MySQL database system for student data analysis">
+    <title>Educational Insights DB | Doğukan Taha Tıraş</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="project-detail.css">
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo"><span class="logo-bracket">&lt;</span>DTT<span
+                    class="logo-bracket">/&gt;</span></a>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="../index.html#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="../index.html#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="project-hero">
+        <div class="project-hero-bg gradient-blue"></div>
+        <div class="container">
+            <a href="../index.html#projects" class="back-link"><i class="fas fa-arrow-left"></i> Back to Projects</a>
+            <div class="project-hero-content">
+                <div class="project-badge">Database • SQL</div>
+                <h1>Educational Insights Database</h1>
+                <p class="project-tagline">Comprehensive database management system analyzing 65K+ student records</p>
+                <div class="project-links">
+                    <a href="https://github.com/dodovlski/DB-Management-Sys-Term_Project" target="_blank"
+                        class="btn btn-primary">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="project-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="main-content">
+                    <div class="content-section">
+                        <h2>📋 Project Overview</h2>
+                        <p><strong>Educational Insights Database</strong> is a term project designed to analyze student
+                            data using a properly normalized relational database. The system stores and queries
+                            information about students, universities, scholarships, family details, and extracurricular
+                            activities.</p>
+                        <p>Built using MySQL with Python for data preprocessing and cleaning.</p>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>📊 Database Statistics</h2>
+                        <div class="metrics-grid">
+                            <div class="metric-item">
+                                <span class="metric-value">65K+</span>
+                                <span class="metric-label">Student Records</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-value">7</span>
+                                <span class="metric-label">Main Tables</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-value">3NF</span>
+                                <span class="metric-label">Normalization</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-value">MySQL</span>
+                                <span class="metric-label">RDBMS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🗃️ Database Schema</h2>
+                        <div class="code-block">
+                            <pre>
+┌─────────────────────────────────────────────────────────────────┐
+│                    Educational Insights DB                       │
+├─────────────────────────────────────────────────────────────────┤
+│                                                                  │
+│   ┌──────────────┐         ┌──────────────┐                     │
+│   │   Students   │────────▶│  University  │                     │
+│   │  (65K+ rows) │         │  Information │                     │
+│   └──────────────┘         └──────────────┘                     │
+│          │                                                       │
+│          ├─────────────────┬────────────────┬─────────────────┐ │
+│          ▼                 ▼                ▼                 ▼ │
+│   ┌──────────────┐  ┌──────────────┐  ┌──────────────┐  ┌────────┐
+│   │ Scholarship  │  │   Family     │  │  Activities  │  │Language│
+│   │    Info      │  │   Details    │  │              │  │ Skills │
+│   └──────────────┘  └──────────────┘  └──────────────┘  └────────┘
+│                                                                  │
+└─────────────────────────────────────────────────────────────────┘</pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🎯 Key Features</h2>
+                        <div class="features-list">
+                            <div class="feature-item">
+                                <i class="fas fa-sitemap"></i>
+                                <div>
+                                    <h4>Normalized Design</h4>
+                                    <p>Database normalized to 3NF to eliminate redundancy and ensure data integrity</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-project-diagram"></i>
+                                <div>
+                                    <h4>ER Diagram</h4>
+                                    <p>Comprehensive Entity-Relationship diagram designed in MySQL Workbench</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-code"></i>
+                                <div>
+                                    <h4>Complex SQL Queries</h4>
+                                    <p>JOINs, aggregations, subqueries, and window functions for data analysis</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-broom"></i>
+                                <div>
+                                    <h4>Python Preprocessing</h4>
+                                    <p>Pandas for data cleaning, standardization, and CSV to SQL conversion</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>📝 Example Queries</h2>
+                        <div class="code-block">
+                            <pre>
+-- Find students with scholarships by university
+SELECT u.university_name, COUNT(s.student_id) as scholarship_count
+FROM Students s
+JOIN University u ON s.university_id = u.university_id
+JOIN Scholarship sc ON s.student_id = sc.student_id
+WHERE sc.amount > 0
+GROUP BY u.university_name
+ORDER BY scholarship_count DESC;
+
+-- Average family income by region
+SELECT f.region, AVG(f.family_income) as avg_income
+FROM Family f
+GROUP BY f.region
+HAVING avg_income > 50000;</pre>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🎓 Skills & Learning</h2>
+                        <ul class="skills-learned">
+                            <li>Relational database design principles</li>
+                            <li>Database normalization (1NF, 2NF, 3NF)</li>
+                            <li>ER diagram creation with MySQL Workbench</li>
+                            <li>Complex SQL query writing</li>
+                            <li>Python-MySQL integration</li>
+                            <li>Data preprocessing with Pandas</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <aside class="project-sidebar">
+                    <div class="sidebar-card">
+                        <h3>Tech Stack</h3>
+                        <div class="tech-stack">
+                            <div class="tech-category">
+                                <h4>Database</h4>
+                                <div class="tech-tags">
+                                    <span>MySQL</span>
+                                    <span>MySQL Workbench</span>
+                                    <span>SQL</span>
+                                </div>
+                            </div>
+                            <div class="tech-category">
+                                <h4>Data Processing</h4>
+                                <div class="tech-tags">
+                                    <span>Python</span>
+                                    <span>Pandas</span>
+                                    <span>NumPy</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3>Project Info</h3>
+                        <ul class="project-info-list">
+                            <li><strong>Year:</strong> 2024</li>
+                            <li><strong>Type:</strong> Term Project</li>
+                            <li><strong>Course:</strong> Database Management</li>
+                            <li><strong>Tables:</strong> 7</li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3>Links</h3>
+                        <div class="sidebar-links">
+                            <a href="https://github.com/dodovlski/DB-Management-Sys-Term_Project" target="_blank"><i
+                                    class="fab fa-github"></i> GitHub Repository</a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Designed & Built by <span class="highlight">Doğukan Taha Tıraş</span></p>
+            <p class="footer-copyright">© 2026 All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>

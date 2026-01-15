@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Haier Datathon 2025 - 4th Place - 12-month demand forecasting solution">
+    <title>Haier Datathon 2025 | Doğukan Taha Tıraş</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="project-detail.css">
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo"><span class="logo-bracket">&lt;</span>DTT<span
+                    class="logo-bracket">/&gt;</span></a>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="../index.html#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="../index.html#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="project-hero">
+        <div class="project-hero-bg gradient-gold"></div>
+        <div class="container">
+            <a href="../index.html#projects" class="back-link"><i class="fas fa-arrow-left"></i> Back to Projects</a>
+            <div class="project-hero-content">
+                <div class="project-badge">🏆 4th Place • Data Science</div>
+                <h1>Haier Demand Forecasting</h1>
+                <p class="project-tagline">12-month demand forecasting with LightGBM ensemble for 5.4M+ product catalog
+                </p>
+                <div class="project-links">
+                    <a href="https://github.com/dodovlski/Haier-datathon-2025-4th-place" target="_blank"
+                        class="btn btn-primary">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                    <a href="https://www.kaggle.com/competitions/haier-datathon-2025" target="_blank"
+                        class="btn btn-secondary">
+                        <i class="fab fa-kaggle"></i> Kaggle Competition
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="project-content">
+        <div class="container">
+            <div class="content-grid">
+                <div class="main-content">
+                    <div class="content-section">
+                        <h2>📋 Competition Overview</h2>
+                        <p><strong>Haier Europe 2025 Datathon</strong> challenged participants to develop a robust
+                            12-month demand forecasting solution for Haier's diverse product portfolio. I achieved
+                            <strong>4th place</strong> among all participants.</p>
+                        <p>The competition focused on predicting monthly demand for thousands of product-country
+                            combinations, dealing with extreme sparsity (96% zero values) and complex seasonality
+                            patterns.</p>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>📊 Key Metrics</h2>
+                        <div class="metrics-grid">
+                            <div class="metric-item">
+                                <span class="metric-value">4th</span>
+                                <span class="metric-label">Final Ranking</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-value">5.4M+</span>
+                                <span class="metric-label">Product Combinations</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-value">96%</span>
+                                <span class="metric-label">Data Sparsity</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-value">12</span>
+                                <span class="metric-label">Months Forecast</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🎯 Technical Approach</h2>
+                        <div class="features-list">
+                            <div class="feature-item">
+                                <i class="fas fa-layer-group"></i>
+                                <div>
+                                    <h4>Two-Stage Pipeline</h4>
+                                    <p>LGBMClassifier for zero/non-zero prediction + LGBMRegressor with Tweedie loss for
+                                        quantity estimation</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-random"></i>
+                                <div>
+                                    <h4>10-Seed Ensemble</h4>
+                                    <p>Robust predictions through multi-seed averaging, reducing variance and improving
+                                        stability</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-bolt"></i>
+                                <div>
+                                    <h4>Polars for Speed</h4>
+                                    <p>High-performance data manipulation with Polars, handling millions of rows
+                                        efficiently</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-chart-line"></i>
+                                <div>
+                                    <h4>Strategic Interventions</h4>
+                                    <p>New Product Introduction (NPI) and "Zombie Sales" handling for edge cases</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🔧 Feature Engineering</h2>
+                        <ul class="skills-learned">
+                            <li>Lag features (1, 2, 3, 6, 12 months)</li>
+                            <li>Rolling statistics (mean, std, min, max)</li>
+                            <li>Monthly/Quarterly cyclical encoding</li>
+                            <li>Product lifecycle indicators</li>
+                            <li>Country-level aggregations</li>
+                            <li>Trend and seasonality decomposition</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-section">
+                        <h2>🎓 Skills & Learning</h2>
+                        <ul class="skills-learned">
+                            <li>Advanced time series forecasting</li>
+                            <li>Handling extreme data sparsity</li>
+                            <li>LightGBM hyperparameter optimization</li>
+                            <li>Polars for high-performance data processing</li>
+                            <li>Ensemble modeling strategies</li>
+                            <li>Competition-level feature engineering</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <aside class="project-sidebar">
+                    <div class="sidebar-card">
+                        <h3>Tech Stack</h3>
+                        <div class="tech-stack">
+                            <div class="tech-category">
+                                <h4>ML/Data</h4>
+                                <div class="tech-tags">
+                                    <span>LightGBM</span>
+                                    <span>Polars</span>
+                                    <span>Pandas</span>
+                                    <span>NumPy</span>
+                                    <span>Scikit-learn</span>
+                                </div>
+                            </div>
+                            <div class="tech-category">
+                                <h4>Platform</h4>
+                                <div class="tech-tags">
+                                    <span>Kaggle</span>
+                                    <span>Python</span>
+                                    <span>Jupyter</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3>Competition Info</h3>
+                        <ul class="project-info-list">
+                            <li><strong>Rank:</strong> 4th Place 🏆</li>
+                            <li><strong>Year:</strong> 2025</li>
+                            <li><strong>Platform:</strong> Kaggle</li>
+                            <li><strong>Metric:</strong> Custom Scoring</li>
+                            <li><strong>Duration:</strong> 3 weeks</li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3>Links</h3>
+                        <div class="sidebar-links">
+                            <a href="https://github.com/dodovlski/Haier-datathon-2025-4th-place" target="_blank"><i
+                                    class="fab fa-github"></i> GitHub Repository</a>
+                            <a href="https://www.kaggle.com/competitions/haier-datathon-2025" target="_blank"><i
+                                    class="fab fa-kaggle"></i> Kaggle Competition</a>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Designed & Built by <span class="highlight">Doğukan Taha Tıraş</span></p>
+            <p class="footer-copyright">© 2026 All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>
